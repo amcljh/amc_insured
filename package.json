@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "motion": "^12.23.6",
-    "next": "15.5.21",
+    "next": "15.5.29",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "usehankook": "^0.0.5"
@@ -22,5 +22,10 @@
     "@types/react-dom": "^19",
     "tailwindcss": "^4",
     "typescript": "^5"
+  },
+  "resolutions": {
+    "postcss": "^8.5.18",
+    "nanoid": "^3.3.18",
+    "source-map-js": "^1.2.2"
   }
 }
